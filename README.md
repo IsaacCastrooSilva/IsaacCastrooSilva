@@ -2,7 +2,7 @@
 
 # Hi, I'm Isaac 👋
 
-### Founder & CEO of Nexis Software
+### Founder & CTO of Nexis Software
 
 #### Building custom business software, scalable solutions, and modern enterprise applications.
 
